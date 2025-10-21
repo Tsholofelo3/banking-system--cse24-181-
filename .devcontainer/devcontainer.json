@@ -1,0 +1,23 @@
+{
+  "name": "Banking System Dev Container",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "redhat.java",
+        "vscjava.vscode-maven",
+        "ms-azuretools.vscode-docker",
+        "batisteo.vscode-database-client",
+        "esbenp.prettier-vscode"
+      ],
+      "settings": {
+        "terminal.integrated.shell.linux": "/bin/bash"
+      }
+    }
+  },
+  "forwardPorts": [8080],
+  "postCreateCommand": "mvn -v || true && sqlite3 --version || true",
+  "remoteUser": "vscode"
+}
