@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns="http://javafx.com/javafx/20"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.makoba.banking.controller.DepositController"
+      alignment="CENTER" spacing="12" style="-fx-padding: 20;">
+    <Label text="Deposit Money" style="-fx-font-size: 18; -fx-font-weight: bold;"/>
+    <TextField fx:id="amountField" promptText="Amount to deposit"/>
+    <Label fx:id="messageLabel" textFill="green"/>
+    <Button text="Deposit" onAction="#handleDeposit" minWidth="200"/>
+    <Button text="Back" onAction="#goBack" minWidth="200"/>
+</VBox>

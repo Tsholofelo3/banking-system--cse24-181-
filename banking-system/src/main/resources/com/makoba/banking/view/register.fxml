@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns="http://javafx.com/javafx/20"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.makoba.banking.controller.RegisterController"
+      alignment="CENTER" spacing="12" style="-fx-padding: 20;">
+    <Label text="Create Account" style="-fx-font-size: 18; -fx-font-weight: bold;"/>
+    <TextField fx:id="usernameField" promptText="Username"/>
+    <PasswordField fx:id="passwordField" promptText="Password"/>
+    <Label fx:id="messageLabel" textFill="red"/>
+    <Button text="Register" onAction="#handleRegister" minWidth="200"/>
+    <Button text="Back to Login" onAction="#backToLogin" minWidth="200"/>
+</VBox>
